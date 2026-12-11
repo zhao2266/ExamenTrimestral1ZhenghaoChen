@@ -1,0 +1,105 @@
+[
+  {
+    "id": 1,
+    "nombre": "Luna",
+    "especie": "Perro",
+    "fechaNacimiento": "2021-04-12",
+    "nombreDueno": "Ana López",
+    "telefonoDueno": "654123789",
+    "ultimaVisita": null,
+    "visitas": []
+  },
+  {
+    "id": 2,
+    "nombre": "Milo",
+    "especie": "Gato",
+    "fechaNacimiento": "2020-09-03",
+    "nombreDueno": "Carlos Romero",
+    "telefonoDueno": "622987654",
+    "ultimaVisita": "2026-05-18",
+    "visitas": [
+      {
+        "id": 1,
+        "fecha": "2025-11-10",
+        "motivo": "Vacunación anual",
+        "importe": 45.00
+      },
+      {
+        "id": 2,
+        "fecha": "2026-05-18",
+        "motivo": "Revisión general",
+        "importe": 35.00
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Nala",
+    "especie": "Conejo",
+    "fechaNacimiento": "2022-02-20",
+    "nombreDueno": "Elena García",
+    "telefonoDueno": "611223344",
+    "ultimaVisita": "2026-09-02",
+    "visitas": [
+      {
+        "id": 3,
+        "fecha": "2025-03-15",
+        "motivo": "Primera revisión",
+        "importe": 25.00
+      },
+      {
+        "id": 4,
+        "fecha": "2025-10-08",
+        "motivo": "Vacunación",
+        "importe": 30.00
+      },
+      {
+        "id": 5,
+        "fecha": "2026-04-12",
+        "motivo": "Control de peso",
+        "importe": 20.00
+      },
+      {
+        "id": 6,
+        "fecha": "2026-09-02",
+        "motivo": "Revisión dental",
+        "importe": 40.00
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Kiwi",
+    "especie": "Ave",
+    "fechaNacimiento": "2023-07-18",
+    "nombreDueno": "Javier Martín",
+    "telefonoDueno": "677889900",
+    "ultimaVisita": "2026-11-20",
+    "visitas": [
+      {
+        "id": 7,
+        "fecha": "2025-01-20",
+        "motivo": "Chequeo inicial",
+        "importe": 20.00
+      },
+      {
+        "id": 8,
+        "fecha": "2025-08-14",
+        "motivo": "Problema respiratorio",
+        "importe": 55.00
+      },
+      {
+        "id": 9,
+        "fecha": "2026-03-22",
+        "motivo": "Revisión rutinaria",
+        "importe": 25.00
+      },
+      {
+        "id": 10,
+        "fecha": "2026-11-20",
+        "motivo": "Corte de uñas y revisión",
+        "importe": 18.00
+      }
+    ]
+  }
+]
